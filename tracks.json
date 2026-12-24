@@ -1,26 +1,356 @@
 {
-      "resources": [
-        {
-          "source": {
-            "url": "http://192.168.1.222:8000/SHERELLE_-_The_Sweatbox_-_with_Nikki_Nair_m0031l6t_original.m4a",
-            "format": "m4a"
-          },
-          "meta": {
-            "title": "SHERELLE - The Sweatbox - with Nikki Nair",
-            "artist": "Nikki Nair",
-            "album": "The Sweatbox"
-          }
-        },
-        {
-          "source": {
-            "url": "http://192.168.1.222:8000/SHERELLE_-_The_Sweatbox_-_with_GEG_m00318n2_original.m4a",
-            "format": "m4a"
-          },
-          "meta": {
-            "title": "SHERELLE - The Sweatbox - with GEG",
-            "artist": "GEG",
-            "album": "The Sweatbox"
-          }
-        }
-      ]
+  "resources": [
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/SHERELLE_The_Sweatbox_Test_Track_01_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "SHERELLE - The Sweatbox - Test Track 01 (Extended Club Mix)",
+        "artist": "SHERELLE",
+        "album": "The Sweatbox"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Four_Tet_Fabric_Presents_Test_Track_02_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Four Tet - Fabric Presents - Test Track 02 (Extended Club Mix)",
+        "artist": "Four Tet",
+        "album": "Fabric Presents"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Overmono_Good_Lies_Test_Track_03_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Overmono - Good Lies - Test Track 03 (Extended Club Mix)",
+        "artist": "Overmono",
+        "album": "Good Lies"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Joy_Orbison_Still_Slipping_Vol._1_Test_Track_04_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Joy Orbison - Still Slipping Vol. 1 - Test Track 04 (Extended Club Mix)",
+        "artist": "Joy Orbison",
+        "album": "Still Slipping Vol. 1"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Floating_Points_Crush_Test_Track_05_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Floating Points - Crush - Test Track 05 (Extended Club Mix)",
+        "artist": "Floating Points",
+        "album": "Crush"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Bicep_Isles_Test_Track_06_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Bicep - Isles - Test Track 06 (Extended Club Mix)",
+        "artist": "Bicep",
+        "album": "Isles"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Kelly_Lee_Owens_Inner_Song_Test_Track_07_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Kelly Lee Owens - Inner Song - Test Track 07 (Extended Club Mix)",
+        "artist": "Kelly Lee Owens",
+        "album": "Inner Song"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/SHERELLE_The_Sweatbox_Test_Track_08_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "SHERELLE - The Sweatbox - Test Track 08 (Extended Club Mix)",
+        "artist": "SHERELLE",
+        "album": "The Sweatbox"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Four_Tet_Fabric_Presents_Test_Track_09_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Four Tet - Fabric Presents - Test Track 09 (Extended Club Mix)",
+        "artist": "Four Tet",
+        "album": "Fabric Presents"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Overmono_Good_Lies_Test_Track_10_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Overmono - Good Lies - Test Track 10 (Extended Club Mix)",
+        "artist": "Overmono",
+        "album": "Good Lies"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Joy_Orbison_Still_Slipping_Vol._1_Test_Track_11_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Joy Orbison - Still Slipping Vol. 1 - Test Track 11 (Extended Club Mix)",
+        "artist": "Joy Orbison",
+        "album": "Still Slipping Vol. 1"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Floating_Points_Crush_Test_Track_12_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Floating Points - Crush - Test Track 12 (Extended Club Mix)",
+        "artist": "Floating Points",
+        "album": "Crush"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Bicep_Isles_Test_Track_13_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Bicep - Isles - Test Track 13 (Extended Club Mix)",
+        "artist": "Bicep",
+        "album": "Isles"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Kelly_Lee_Owens_Inner_Song_Test_Track_14_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Kelly Lee Owens - Inner Song - Test Track 14 (Extended Club Mix)",
+        "artist": "Kelly Lee Owens",
+        "album": "Inner Song"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/SHERELLE_The_Sweatbox_Test_Track_15_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "SHERELLE - The Sweatbox - Test Track 15 (Extended Club Mix)",
+        "artist": "SHERELLE",
+        "album": "The Sweatbox"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Four_Tet_Fabric_Presents_Test_Track_16_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Four Tet - Fabric Presents - Test Track 16 (Extended Club Mix)",
+        "artist": "Four Tet",
+        "album": "Fabric Presents"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Overmono_Good_Lies_Test_Track_17_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Overmono - Good Lies - Test Track 17 (Extended Club Mix)",
+        "artist": "Overmono",
+        "album": "Good Lies"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Joy_Orbison_Still_Slipping_Vol._1_Test_Track_18_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Joy Orbison - Still Slipping Vol. 1 - Test Track 18 (Extended Club Mix)",
+        "artist": "Joy Orbison",
+        "album": "Still Slipping Vol. 1"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Floating_Points_Crush_Test_Track_19_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Floating Points - Crush - Test Track 19 (Extended Club Mix)",
+        "artist": "Floating Points",
+        "album": "Crush"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Bicep_Isles_Test_Track_20_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Bicep - Isles - Test Track 20 (Extended Club Mix)",
+        "artist": "Bicep",
+        "album": "Isles"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Kelly_Lee_Owens_Inner_Song_Test_Track_21_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Kelly Lee Owens - Inner Song - Test Track 21 (Extended Club Mix)",
+        "artist": "Kelly Lee Owens",
+        "album": "Inner Song"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/SHERELLE_The_Sweatbox_Test_Track_22_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "SHERELLE - The Sweatbox - Test Track 22 (Extended Club Mix)",
+        "artist": "SHERELLE",
+        "album": "The Sweatbox"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Four_Tet_Fabric_Presents_Test_Track_23_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Four Tet - Fabric Presents - Test Track 23 (Extended Club Mix)",
+        "artist": "Four Tet",
+        "album": "Fabric Presents"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Overmono_Good_Lies_Test_Track_24_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Overmono - Good Lies - Test Track 24 (Extended Club Mix)",
+        "artist": "Overmono",
+        "album": "Good Lies"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Joy_Orbison_Still_Slipping_Vol._1_Test_Track_25_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Joy Orbison - Still Slipping Vol. 1 - Test Track 25 (Extended Club Mix)",
+        "artist": "Joy Orbison",
+        "album": "Still Slipping Vol. 1"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Floating_Points_Crush_Test_Track_26_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Floating Points - Crush - Test Track 26 (Extended Club Mix)",
+        "artist": "Floating Points",
+        "album": "Crush"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Bicep_Isles_Test_Track_27_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Bicep - Isles - Test Track 27 (Extended Club Mix)",
+        "artist": "Bicep",
+        "album": "Isles"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Kelly_Lee_Owens_Inner_Song_Test_Track_28_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Kelly Lee Owens - Inner Song - Test Track 28 (Extended Club Mix)",
+        "artist": "Kelly Lee Owens",
+        "album": "Inner Song"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/SHERELLE_The_Sweatbox_Test_Track_29_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "SHERELLE - The Sweatbox - Test Track 29 (Extended Club Mix)",
+        "artist": "SHERELLE",
+        "album": "The Sweatbox"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Four_Tet_Fabric_Presents_Test_Track_30_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Four Tet - Fabric Presents - Test Track 30 (Extended Club Mix)",
+        "artist": "Four Tet",
+        "album": "Fabric Presents"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Overmono_Good_Lies_Test_Track_31_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Overmono - Good Lies - Test Track 31 (Extended Club Mix)",
+        "artist": "Overmono",
+        "album": "Good Lies"
+      }
+    },
+    {
+      "source": {
+        "url": "http://192.168.1.222:8000/Joy_Orbison_Still_Slipping_Vol._1_Test_Track_32_Extended_Club_Mix_original.m4a",
+        "format": "m4a"
+      },
+      "meta": {
+        "title": "Joy Orbison - Still Slipping Vol. 1 - Test Track 32 (Extended Club Mix)",
+        "artist": "Joy Orbison",
+        "album": "Still Slipping Vol. 1"
+      }
+    }
+  ]
 }
